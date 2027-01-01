@@ -1,0 +1,12 @@
+name: GooseUI
+on:
+  pull_request:
+  push:
+    branches: [main, dev, master]
+permissions:
+  contents: read
+jobs:
+  gooseui:
+    permissions:
+      contents: read
+    uses: gooselabs-x/gooseui/.github/workflows/site-check.yml@fe7bc037fac251a34fbd31778b69ab615d1b2dd2 # cli-v0.3.0
